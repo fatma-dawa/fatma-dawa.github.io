@@ -355,7 +355,7 @@ textarea{height:112px;resize:none}
     if(form.elements._honey.value){return}
     err.style.display='none';btn.disabled=true;btn.textContent='SENDING...';
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({name:name||'A guest',message:msg,_subject:'Private message for Eslam & Nisreen'+(name?' from '+name:''),_template:'table',_captcha:'false'})})
+      body:JSON.stringify({name:name||'A guest',message:msg,_subject:'Private message for Eslam & Nisreen'+(name?' from '+name:''),_template:'table',_cc:'nisreenosama322@gmail.com,nisreen13osama72002@gmail.com',_captcha:'false'})})
     .then(function(r){if(!r.ok)throw 0;return r.json()})
     .then(function(j){if(j&&j.success==='false')throw 0;form.style.display='none';document.getElementById('thanks').style.display='block'})
     .catch(function(){btn.disabled=false;btn.textContent='SEND MESSAGE';err.style.display='block'});
